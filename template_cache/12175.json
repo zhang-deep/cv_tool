@@ -1,0 +1,1149 @@
+{
+  "id": 12175,
+  "template_type": 1,
+  "template_id": 12175,
+  "template_name": "主模板",
+  "school_id": 0,
+  "test_id": 1484,
+  "subject_id": 6,
+  "paper_id": 11363,
+  "paper_thickness": 0,
+  "paper_type": "vertical",
+  "paper_color": "0",
+  "paper_num": 1,
+  "paper_sheet": 2,
+  "original_img_urls": [
+    {
+      "page_index": 0,
+      "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000001_296b041c97ddc26f4042986fe05cf6be.png",
+      "invalid_sheet": false
+    },
+    {
+      "page_index": 1,
+      "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000002_879a4e6cf938ade61563c1a2d797acb1.png",
+      "invalid_sheet": false
+    }
+  ],
+  "img_urls": [
+    {
+      "page_index": 0,
+      "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000001_296b041c97ddc26f4042986fe05cf6be.png",
+      "rotation": 0
+    },
+    {
+      "page_index": 1,
+      "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000002_879a4e6cf938ade61563c1a2d797acb1.png",
+      "rotation": 0
+    }
+  ],
+  "position_json": [
+    {
+      "page_index": 0,
+      "gen_locate_points": [
+        [
+          {
+            "x": 86,
+            "y": 180
+          },
+          {
+            "x": 86,
+            "y": 207
+          },
+          {
+            "x": 126,
+            "y": 207
+          },
+          {
+            "x": 126,
+            "y": 180
+          }
+        ],
+        [
+          {
+            "x": 1485,
+            "y": 178
+          },
+          {
+            "x": 1485,
+            "y": 206
+          },
+          {
+            "x": 1526,
+            "y": 206
+          },
+          {
+            "x": 1526,
+            "y": 178
+          }
+        ],
+        [
+          {
+            "x": 1502,
+            "y": 2239
+          },
+          {
+            "x": 1502,
+            "y": 2269
+          },
+          {
+            "x": 1544,
+            "y": 2269
+          },
+          {
+            "x": 1544,
+            "y": 2239
+          }
+        ]
+      ],
+      "gen_locate_points_ran": [
+        {
+          "x": 77,
+          "y": 173,
+          "width": 58,
+          "height": 41
+        },
+        {
+          "x": 1472,
+          "y": 167,
+          "width": 66,
+          "height": 51
+        },
+        {
+          "x": 1491,
+          "y": 2230,
+          "width": 61,
+          "height": 47
+        }
+      ]
+    },
+    {
+      "page_index": 1,
+      "gen_locate_points": [
+        [
+          {
+            "x": 1358,
+            "y": 2233
+          },
+          {
+            "x": 1358,
+            "y": 2262
+          },
+          {
+            "x": 1400,
+            "y": 2262
+          },
+          {
+            "x": 1400,
+            "y": 2233
+          }
+        ],
+        [
+          {
+            "x": 256,
+            "y": 2232
+          },
+          {
+            "x": 256,
+            "y": 2262
+          },
+          {
+            "x": 298,
+            "y": 2262
+          },
+          {
+            "x": 298,
+            "y": 2232
+          }
+        ],
+        [
+          {
+            "x": 246,
+            "y": 179
+          },
+          {
+            "x": 246,
+            "y": 206
+          },
+          {
+            "x": 286,
+            "y": 206
+          },
+          {
+            "x": 286,
+            "y": 179
+          }
+        ]
+      ],
+      "gen_locate_points_ran": [
+        {
+          "x": 1348,
+          "y": 2227,
+          "width": 66,
+          "height": 44
+        },
+        {
+          "x": 246,
+          "y": 2226,
+          "width": 60,
+          "height": 42
+        },
+        {
+          "x": 238,
+          "y": 172,
+          "width": 63,
+          "height": 40
+        }
+      ]
+    }
+  ],
+  "title_json": {
+    "page_sheets": [
+      {
+        "page_index": 0,
+        "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000001_296b041c97ddc26f4042986fe05cf6be.png",
+        "direction_block_point": {
+          "x": 690,
+          "y": 217,
+          "width": 232,
+          "height": 53
+        }
+      },
+      {
+        "page_index": 1,
+        "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000002_879a4e6cf938ade61563c1a2d797acb1.png",
+        "direction_block_point": {
+          "x": 615,
+          "y": 2230,
+          "width": 428,
+          "height": 34
+        }
+      }
+    ]
+  },
+  "stu_num_json": {
+    "page_sheets": [
+      {
+        "page_index": 0,
+        "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000001_296b041c97ddc26f4042986fe05cf6be.png",
+        "num_type": 1,
+        "bar_code": [],
+        "ticket_num": {
+          "count": 9,
+          "first_option": {
+            "x": 14,
+            "y": 9,
+            "width": 32,
+            "height": 15
+          },
+          "col_offset": 23,
+          "row_offset": 16.5,
+          "ticket_locate_param": {
+            "num_style": 1,
+            "value_map": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "direct": 1,
+            "item_num": 9,
+            "option_num": 10
+          },
+          "position": {
+            "x": 146,
+            "y": 391,
+            "width": 505,
+            "height": 322,
+            "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000001_296b041c97ddc26f4042986fe05cf6be.png"
+          }
+        }
+      }
+    ]
+  },
+  "objective_json": {
+    "page_sheets": [
+      {
+        "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000001_296b041c97ddc26f4042986fe05cf6be.png",
+        "page_index": 0,
+        "sections": [
+          {
+            "x": 161,
+            "y": 812,
+            "width": 259,
+            "height": 197,
+            "objectives": [
+              {
+                "title_sort": "一",
+                "exam_sort": 1,
+                "title_xy": {
+                  "x": "7",
+                  "y": "4"
+                },
+                "objective_rect": [
+                  {
+                    "x": 54,
+                    "y": 8,
+                    "width": 35,
+                    "height": 20
+                  },
+                  {
+                    "x": 108,
+                    "y": 9,
+                    "width": 35,
+                    "height": 20
+                  },
+                  {
+                    "x": 163,
+                    "y": 9,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 218,
+                    "y": 9,
+                    "width": 35,
+                    "height": 20
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 2,
+                "title_xy": {
+                  "x": "4",
+                  "y": "45"
+                },
+                "objective_rect": [
+                  {
+                    "x": 54,
+                    "y": 48,
+                    "width": 35,
+                    "height": 20
+                  },
+                  {
+                    "x": 109,
+                    "y": 48,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 163,
+                    "y": 49,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 217,
+                    "y": 49,
+                    "width": 36,
+                    "height": 19
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 3,
+                "title_xy": {
+                  "x": "5",
+                  "y": "85"
+                },
+                "objective_rect": [
+                  {
+                    "x": 54,
+                    "y": 87,
+                    "width": 35,
+                    "height": 19
+                  },
+                  {
+                    "x": 109,
+                    "y": 87,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 163,
+                    "y": 87,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 219,
+                    "y": 87,
+                    "width": 34,
+                    "height": 19
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 4,
+                "title_xy": {
+                  "x": "4",
+                  "y": "124"
+                },
+                "objective_rect": [
+                  {
+                    "x": 54,
+                    "y": 125,
+                    "width": 35,
+                    "height": 20
+                  },
+                  {
+                    "x": 109,
+                    "y": 125,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 163,
+                    "y": 126,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 219,
+                    "y": 126,
+                    "width": 35,
+                    "height": 19
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 5,
+                "title_xy": {
+                  "x": "6",
+                  "y": "165"
+                },
+                "objective_rect": [
+                  {
+                    "x": 55,
+                    "y": 165,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 110,
+                    "y": 164,
+                    "width": 34,
+                    "height": 21
+                  },
+                  {
+                    "x": 164,
+                    "y": 165,
+                    "width": 35,
+                    "height": 19
+                  },
+                  {
+                    "x": 218,
+                    "y": 165,
+                    "width": 37,
+                    "height": 19
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              }
+            ],
+            "createTime": 1779349800252,
+            "orientation": 0
+          },
+          {
+            "x": 488,
+            "y": 812,
+            "width": 263,
+            "height": 195,
+            "objectives": [
+              {
+                "title_sort": "一",
+                "exam_sort": 6,
+                "title_xy": {
+                  "x": "8",
+                  "y": "4"
+                },
+                "objective_rect": [
+                  {
+                    "x": 57,
+                    "y": 8,
+                    "width": 35,
+                    "height": 21
+                  },
+                  {
+                    "x": 112,
+                    "y": 8,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 166,
+                    "y": 8,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 222,
+                    "y": 8,
+                    "width": 36,
+                    "height": 19
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 7,
+                "title_xy": {
+                  "x": "9",
+                  "y": "43"
+                },
+                "objective_rect": [
+                  {
+                    "x": 57,
+                    "y": 47,
+                    "width": 37,
+                    "height": 20
+                  },
+                  {
+                    "x": 112,
+                    "y": 48,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 166,
+                    "y": 48,
+                    "width": 38,
+                    "height": 18
+                  },
+                  {
+                    "x": 222,
+                    "y": 48,
+                    "width": 36,
+                    "height": 19
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 8,
+                "title_xy": {
+                  "x": "8",
+                  "y": "84"
+                },
+                "objective_rect": [
+                  {
+                    "x": 57,
+                    "y": 86,
+                    "width": 37,
+                    "height": 19
+                  },
+                  {
+                    "x": 112,
+                    "y": 86,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 166,
+                    "y": 86,
+                    "width": 37,
+                    "height": 19
+                  },
+                  {
+                    "x": 222,
+                    "y": 86,
+                    "width": 36,
+                    "height": 19
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 9,
+                "title_xy": {
+                  "x": "8",
+                  "y": "123"
+                },
+                "objective_rect": [
+                  {
+                    "x": 58,
+                    "y": 124,
+                    "width": 36,
+                    "height": 21
+                  },
+                  {
+                    "x": 112,
+                    "y": 125,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 167,
+                    "y": 125,
+                    "width": 35,
+                    "height": 20
+                  },
+                  {
+                    "x": 222,
+                    "y": 125,
+                    "width": 36,
+                    "height": 20
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 10,
+                "title_xy": {
+                  "x": "4",
+                  "y": "163"
+                },
+                "objective_rect": [
+                  {
+                    "x": 58,
+                    "y": 164,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 112,
+                    "y": 164,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 168,
+                    "y": 164,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 223,
+                    "y": 164,
+                    "width": 36,
+                    "height": 20
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              }
+            ],
+            "createTime": 1779349800252,
+            "orientation": 0
+          },
+          {
+            "x": 818,
+            "y": 812,
+            "width": 264,
+            "height": 195,
+            "objectives": [
+              {
+                "title_sort": "一",
+                "exam_sort": 11,
+                "title_xy": {
+                  "x": "4",
+                  "y": "4"
+                },
+                "objective_rect": [
+                  {
+                    "x": 58,
+                    "y": 8,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 113,
+                    "y": 8,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 168,
+                    "y": 8,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 224,
+                    "y": 7,
+                    "width": 35,
+                    "height": 21
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 12,
+                "title_xy": {
+                  "x": "5",
+                  "y": "44"
+                },
+                "objective_rect": [
+                  {
+                    "x": 58,
+                    "y": 48,
+                    "width": 36,
+                    "height": 18
+                  },
+                  {
+                    "x": 114,
+                    "y": 47,
+                    "width": 34,
+                    "height": 19
+                  },
+                  {
+                    "x": 168,
+                    "y": 47,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 224,
+                    "y": 47,
+                    "width": 36,
+                    "height": 20
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 13,
+                "title_xy": {
+                  "x": "6",
+                  "y": "83"
+                },
+                "objective_rect": [
+                  {
+                    "x": 58,
+                    "y": 86,
+                    "width": 36,
+                    "height": 18
+                  },
+                  {
+                    "x": 114,
+                    "y": 85,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 169,
+                    "y": 85,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 224,
+                    "y": 85,
+                    "width": 35,
+                    "height": 20
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 1,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 14,
+                "title_xy": {
+                  "x": "5",
+                  "y": "123"
+                },
+                "objective_rect": [
+                  {
+                    "x": 58,
+                    "y": 124,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 114,
+                    "y": 124,
+                    "width": 35,
+                    "height": 20
+                  },
+                  {
+                    "x": 169,
+                    "y": 124,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 224,
+                    "y": 124,
+                    "width": 36,
+                    "height": 20
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 2,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 15,
+                "title_xy": {
+                  "x": "5",
+                  "y": "163"
+                },
+                "objective_rect": [
+                  {
+                    "x": 59,
+                    "y": 164,
+                    "width": 35,
+                    "height": 19
+                  },
+                  {
+                    "x": 115,
+                    "y": 164,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 169,
+                    "y": 163,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 226,
+                    "y": 163,
+                    "width": 34,
+                    "height": 21
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 2,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              }
+            ],
+            "createTime": 1779349800252,
+            "orientation": 0
+          },
+          {
+            "x": 1158,
+            "y": 813,
+            "width": 255,
+            "height": 111,
+            "objectives": [
+              {
+                "title_sort": "一",
+                "exam_sort": 16,
+                "title_xy": {
+                  "x": "5",
+                  "y": "4"
+                },
+                "objective_rect": [
+                  {
+                    "x": 49,
+                    "y": 6,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 104,
+                    "y": 6,
+                    "width": 36,
+                    "height": 20
+                  },
+                  {
+                    "x": 159,
+                    "y": 6,
+                    "width": 37,
+                    "height": 20
+                  },
+                  {
+                    "x": 215,
+                    "y": 6,
+                    "width": 36,
+                    "height": 20
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 2,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 17,
+                "title_xy": {
+                  "x": "4",
+                  "y": "42"
+                },
+                "objective_rect": [
+                  {
+                    "x": 50,
+                    "y": 46,
+                    "width": 35,
+                    "height": 18
+                  },
+                  {
+                    "x": 105,
+                    "y": 45,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 160,
+                    "y": 45,
+                    "width": 35,
+                    "height": 20
+                  },
+                  {
+                    "x": 215,
+                    "y": 46,
+                    "width": 36,
+                    "height": 19
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 2,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              },
+              {
+                "title_sort": "一",
+                "exam_sort": 18,
+                "title_xy": {
+                  "x": "5",
+                  "y": "80"
+                },
+                "objective_rect": [
+                  {
+                    "x": 50,
+                    "y": 84,
+                    "width": 35,
+                    "height": 19
+                  },
+                  {
+                    "x": 105,
+                    "y": 84,
+                    "width": 34,
+                    "height": 20
+                  },
+                  {
+                    "x": 160,
+                    "y": 84,
+                    "width": 36,
+                    "height": 19
+                  },
+                  {
+                    "x": 215,
+                    "y": 84,
+                    "width": 36,
+                    "height": 19
+                  }
+                ],
+                "option_list": [
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "exam_type": 2,
+                "editTitle": 0,
+                "editPosiOrSize": 0,
+                "addExam": 0
+              }
+            ],
+            "createTime": 1779349800252,
+            "orientation": 0
+          }
+        ]
+      },
+      {
+        "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000002_879a4e6cf938ade61563c1a2d797acb1.png",
+        "page_index": 1,
+        "sections": []
+      }
+    ]
+  },
+  "other_json": {
+    "miss_exam": {
+      "page_sheets": [
+        {
+          "page_index": 0,
+          "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000001_296b041c97ddc26f4042986fe05cf6be.png",
+          "gen_miss_point": [],
+          "gen_miss_points_ran": []
+        },
+        {
+          "page_index": 1,
+          "img_url": "https://fangaoyue.oss-cn-beijing.aliyuncs.com/0_attachment/2026-05-21/rotation_180_000002_879a4e6cf938ade61563c1a2d797acb1.png",
+          "gen_miss_point": [],
+          "gen_miss_points_ran": []
+        }
+      ]
+    }
+  },
+  "is_auto": 0,
+  "dog_ear": 1,
+  "status": 2,
+  "operate_id": 2310,
+  "create_date": "2026-05-21 09:42:31",
+  "update_date": "2026-05-21 15:50:32",
+  "resolution": 200,
+  "is_filter_red": 0,
+  "scan_color": 0,
+  "paper_invalid_sheet": [],
+  "is_new": 1,
+  "objective_num": 18,
+  "can_edit": false,
+  "upload_original": 0,
+  "is_main": 1
+}
